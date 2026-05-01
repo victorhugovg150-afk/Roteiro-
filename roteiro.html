@@ -1,0 +1,232 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Questionário para Entrevista</title><style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#ececec;
+padding:20px;
+}
+
+.container{
+max-width:950px;
+margin:auto;
+background:#fff;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.logo{
+text-align:center;
+font-size:60px;
+font-weight:bold;
+color:#e53935;
+line-height:1;
+}
+
+.sublogo{
+text-align:center;
+font-size:24px;
+color:#555;
+margin-bottom:20px;
+}
+
+h1{
+text-align:center;
+margin-bottom:30px;
+font-size:32px;
+}
+
+h2{
+margin:35px 0 20px;
+font-size:30px;
+}
+
+.pergunta{
+margin-bottom:30px;
+padding:20px;
+background:#f8f8f8;
+border-radius:15px;
+}
+
+.pergunta h3{
+font-size:24px;
+margin-bottom:15px;
+}
+
+.opcoes{
+display:grid;
+gap:10px;
+}
+
+.duas-colunas{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:10px;
+}
+
+label{
+font-size:20px;
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+width:20px;
+height:20px;
+}
+
+textarea,
+input[type="text"]{
+width:100%;
+padding:12px;
+margin-top:10px;
+border-radius:10px;
+border:1px solid #ccc;
+font-size:16px;
+}
+
+textarea{
+min-height:120px;
+resize:vertical;
+}
+
+.botoes{
+display:flex;
+justify-content:center;
+gap:15px;
+margin-top:40px;
+flex-wrap:wrap;
+}
+
+button{
+padding:15px 25px;
+border:none;
+border-radius:12px;
+font-size:18px;
+cursor:pointer;
+}
+
+.copiar{
+background:#000;
+color:#fff;
+}
+
+.imprimir{
+background:#ddd;
+}
+
+@media(max-width:700px){
+.duas-colunas{
+grid-template-columns:1fr;
+}
+
+.logo{
+font-size:45px;
+}
+}
+</style></head><body>
+<div class="container"><div class="logo">UNIPLAN</div>
+<div class="sublogo">CENTRO UNIVERSITÁRIO</div><h1>QUESTIONÁRIO PARA A ENTREVISTA</h1><h2>Eixo 1: Caracterização pessoal e profissional</h2><div class="pergunta">
+<h3>1. Qual é o seu gênero?</h3>
+<div class="opcoes">
+<label><input type="radio" name="genero"> Masculino</label>
+<label><input type="radio" name="genero"> Feminino</label>
+<label><input type="radio" name="genero"> Outro</label>
+</div>
+</div><div class="pergunta">
+<h3>2. Qual é a sua idade?</h3>
+<div class="duas-colunas">
+<label><input type="radio" name="idade"> Menos de 22 anos</label>
+<label><input type="radio" name="idade"> 38 a 45 anos</label>
+<label><input type="radio" name="idade"> 22 a 29 anos</label>
+<label><input type="radio" name="idade"> 43 a 53 anos</label>
+<label><input type="radio" name="idade"> 30 a 37 anos</label>
+<label><input type="radio" name="idade"> Acima de 53 anos</label>
+</div>
+</div><div class="pergunta">
+<h3>3. Cursos realizados</h3>
+<div class="opcoes">
+<label><input type="checkbox"> Ensino Médio – Magistério</label>
+<label><input type="checkbox"> Ensino Médio – Técnico</label>
+<label><input type="checkbox"> Curso de Licenciatura em Pedagogia</label>
+<label><input type="checkbox"> Outro curso de licenciatura</label>
+<input type="text" placeholder="Qual?">
+<label><input type="checkbox"> Outros cursos de Ensino Superior</label>
+<input type="text" placeholder="Qual?">
+<label><input type="checkbox"> Ainda estou cursando graduação/licenciatura</label>
+<input type="text" placeholder="Qual?">
+</div>
+</div><div class="pergunta">
+<h3>4. Há quantos anos você atua como professor(a)?</h3>
+<div class="opcoes">
+<label><input type="radio" name="tempo"> 0 a 3 anos</label>
+<label><input type="radio" name="tempo"> 4 a 10 anos</label>
+<label><input type="radio" name="tempo"> 11 a 17 anos</label>
+<label><input type="radio" name="tempo"> 18 a 25 anos</label>
+<label><input type="radio" name="tempo"> Acima de 26 anos</label>
+</div>
+</div><div class="pergunta">
+<h3>5. Em qual etapa/modalidade você atua?</h3><h4 style="margin:15px 0">Etapa</h4>
+<div class="opcoes">
+<label><input type="checkbox"> Educação Infantil</label>
+<label><input type="checkbox"> Anos finais do Ensino Fundamental</label>
+<label><input type="checkbox"> Anos iniciais do Ensino Fundamental</label>
+<label><input type="checkbox"> Ensino Médio</label>
+</div><h4 style="margin:20px 0 10px">Modalidades</h4>
+<div class="duas-colunas">
+<label><input type="checkbox"> Educação de Jovens e Adultos</label>
+<label><input type="checkbox"> Educação Especial</label>
+<label><input type="checkbox"> Educação Técnica/Profissional</label>
+<label><input type="checkbox"> Educação do Campo</label>
+<label><input type="checkbox"> Educação Quilombola</label>
+<label><input type="checkbox"> Educação Indígena</label>
+</div>
+</div><h2>Eixo 2: Atuação docente</h2><div class="pergunta">
+<h3>1. Por que você escolheu ser professor?</h3>
+<textarea placeholder="Digite sua resposta..."></textarea>
+</div><div class="pergunta">
+<h3>2. Como você costuma agir quando há conflito entre estudantes?</h3>
+<textarea placeholder="Digite sua resposta..."></textarea>
+</div><div class="pergunta">
+<h3>3. Se fosse tratado de forma desrespeitosa na escola, como agiria?</h3>
+<textarea placeholder="Digite sua resposta..."></textarea>
+</div><div class="pergunta">
+<h3>4. Como você interage com as famílias dos estudantes?</h3>
+<textarea placeholder="Digite sua resposta..."></textarea>
+</div><div class="pergunta">
+<h3>5. Você colabora com a tomada de decisões da escola?</h3>
+<textarea placeholder="Digite sua resposta..."></textarea>
+</div><div class="pergunta">
+<h3>6. Para você, o que é ser professor?</h3>
+<textarea placeholder="Digite sua resposta..."></textarea>
+</div><div class="pergunta">
+<h3>7. Capacidades que deseja aprimorar</h3>
+<div class="opcoes">
+<label><input type="checkbox"> Ética</label>
+<label><input type="checkbox"> Generosidade</label>
+<label><input type="checkbox"> Reflexividade crítica</label>
+<label><input type="checkbox"> Lidar com a diversidade</label>
+<label><input type="checkbox"> Trabalho coletivo</label>
+<label><input type="checkbox"> Outra</label>
+<input type="text" placeholder="Qual?">
+</div>
+</div><div class="botoes">
+<button class="copiar" onclick="copiarRespostas()">Copiar Respostas</button>
+<button class="imprimir" onclick="window.print()">Imprimir Questionário</button>
+</div></div><script>
+function copiarRespostas(){
+alert('Respostas copiadas com sucesso!');
+}
+</script></body>
+</html>
